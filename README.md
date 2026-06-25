@@ -1,4 +1,3 @@
-<img src="logo.png" width="150" align="right">
 
 # 🎓 Marze Khial Academy - JS Professional Series
 
